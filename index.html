@@ -1,1 +1,78 @@
 
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reparos Já | Manutenção e Marido de Aluguel</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">Reparos<span>Já</span></div>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Soluções Rápidas para sua Casa</h1>
+        <p>Manutenção elétrica, hidráulica e reparos em geral com quem entende do assunto.</p>
+        <a href="#contato" class="btn-principal">Solicitar Orçamento</a>
+    </section>
+
+    <section id="depoimentos">
+        <h2>O que nossos clientes dizem</h2>
+        <div class="container-cards">
+            <div class="card">
+                <div class="estrelas">★★★★★</div>
+                <p>"Serviço impecável! O técnico chegou no horário e resolveu o problema da fiação rapidamente."</p>
+                <span>— Ricardo Silva</span>
+            </div>
+            <div class="card">
+                <div class="estrelas">★★★★★</div>
+                <p>"Muito educados e organizados. Fizeram a instalação do ar-condicionado e deixaram tudo limpo."</p>
+                <span>— Ana Costa</span>
+            </div>
+            <div class="card">
+                <div class="estrelas">★★★★★</div>
+                <p>"Preço justo e atendimento rápido pelo WhatsApp. Salvaram meu final de semana."</p>
+                <span>— Marcos Oliveira</span>
+            </div>
+            <div class="card">
+                <div class="estrelas">★★★★★</div>
+                <p>"Excelente profissional. Montou meus móveis com muito capricho. Nota 10!"</p>
+                <span>— Juliana Pires</span>
+            </div>
+            <div class="card">
+                <div class="estrelas">★★★★★</div>
+                <p>"Transparência total no orçamento. Ganharam um cliente fiel."</p>
+                <span>— Carlos Eduardo</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="contato">
+        <h2>Peça seu orçamento agora</h2>
+        <form id="contatoForm">
+            <input type="text" id="nome" placeholder="Seu Nome Completo" required>
+            <input type="tel" id="telefone" placeholder="(00) 00000-0000" maxlength="15" required>
+            <select id="servico" required>
+                <option value="">Qual serviço você precisa?</option>
+                <option value="eletrica">Elétrica</option>
+                <option value="hidraulica">Hidráulica</option>
+                <option value="montagem">Montagem de Móveis</option>
+                <option value="outros">Outros Reparos</option>
+            </select>
+            <textarea id="mensagem" placeholder="Descreva brevemente o problema..." required></textarea>
+            <button type="submit">Enviar pelo WhatsApp</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 Reparos Já - Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
